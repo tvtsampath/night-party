@@ -1,0 +1,15 @@
+{
+  "couple": {
+    "bride": "Bhashi",
+    "groom": "Sandaru"
+  },
+  "guests": [
+    {
+      "slug": "sample-guest",
+      "salutation": "",
+      "name": "Sample Guest",
+      "display": "Sample Guest",
+      "phone": ""
+    }
+  ]
+}
