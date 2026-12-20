@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sandaru &amp; Bhashi · Homecoming Invitation</title>
-  <meta name="description" content="Together with their parents, Sandaru and Bhashi warmly request the honour of your presence to celebrate their homecoming on Sunday, 17 January 2027 at Rozella Banquets, Rozella Station Road." />
+  <title>Bhashi &amp; Sandaru · Evening Reception Invitation</title>
+  <meta name="description" content="Together with their parents, Bhashi and Sandaru warmly request the honour of your presence at their evening reception on Tuesday, 19 January 2027 at The Rusty Villa, Kotagala, Hatton." />
   <meta name="theme-color" content="#f7f0e3" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,15 +22,6 @@
     <button type="button" data-lang="si" aria-pressed="false">සිං</button>
   </div>
 
-  <!-- MUSIC -->
-  <button class="music-toggle is-muted" id="musicToggle" type="button" aria-label="Play music" aria-pressed="true">
-    <svg class="music-note" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path d="M9 17V5l10-2v12" />
-      <circle cx="6" cy="17" r="3" />
-      <circle cx="16" cy="15" r="3" />
-    </svg>
-    <span class="music-slash" aria-hidden="true"></span>
-  </button>
 
   <!-- ============ INTRO / SEAL ============ -->
   <div class="intro" id="intro">
@@ -41,7 +32,7 @@
       <div class="envelope">
         <div class="env-back"></div>
         <div class="env-letter">
-          <span class="env-letter-brand">S&amp;B</span>
+          <span class="env-letter-brand">Bhashi &amp; Sandaru</span>
           <svg class="env-letter-blossom" viewBox="-16 -16 32 32" aria-hidden="true">
             <use href="#blossom" />
           </svg>
@@ -50,19 +41,19 @@
         <div class="env-flap"></div>
         <div class="env-seal">
           <span class="env-seal-ring"></span>
-          <span class="env-seal-mono">D&amp;M</span>
+          <span class="env-seal-mono">B&amp;S</span>
         </div>
       </div>
     </div>
 
     <div class="intro-video" id="introVideo" aria-hidden="true">
-      <video id="introVideoEl" src="Videos/invitation-intro.mp4?v=3" playsinline preload="auto"></video>
+      <video id="introVideoEl" src="Videos/invitation-intro.mp4?v=2" playsinline preload="auto"></video>
     </div>
 
     <div class="intro-inner">
       <div class="seal" aria-hidden="true">
         <span class="seal-ring"></span>
-        <span class="seal-mono">D&amp;M</span>
+        <span class="seal-mono">B&amp;S</span>
       </div>
       <button class="btn-seal" id="openInvite" type="button" data-i18n="openInvite">Open Invitation</button>
       <p class="intro-hint" data-i18n="tapSeal">Tap to break the seal</p>
@@ -114,8 +105,8 @@
         </div>
 
         <p class="families-line" data-i18n="introTogether">Together with our families</p>
-        <p class="eyebrow" data-i18n="heroEyebrow">The Homecoming of</p>
-        <h1 class="names"><span data-i18n="groom">Sandaru</span><br /><span class="amp">&amp;</span><br /><span data-i18n="bride">Bhashi</span></h1>
+        <p class="eyebrow" data-i18n="heroEyebrow">The Evening Reception of</p>
+        <h1 class="names"><span data-i18n="bride">Bhashi</span><br /><span class="amp">&amp;</span><br /><span data-i18n="groom">Sandaru</span></h1>
         <div class="ornament" aria-hidden="true">
           <span class="ornament-line"></span>
           <span class="ornament-flower">✿</span>
@@ -140,13 +131,23 @@
     <section class="section invitation-section" id="invitation">
       <div class="invite-card">
         <p class="eyebrow" data-i18n="togetherParents">Together with their parents</p>
-        <h2 class="script-name" data-i18n="groom">Sandaru</h2>
-        <p class="and-word">&amp;</p>
-        <h2 class="script-name" data-i18n="bride">Bhashi</h2>
-        <p class="invite-text" data-i18n-html="inviteText">warmly request the honour of your presence<br />to celebrate their homecoming on</p>
-        <p class="wedding-date" data-i18n="weddingDate">Sunday, 17 January 2027</p>
-        <p class="wedding-time" data-i18n="weddingTime">10.00 AM – 3.00 PM</p>
-        <p class="wedding-venue" data-i18n-html="weddingVenue">Rozella Banquets<br />Rozella Station Road</p>
+        <div class="parents">
+          <div class="parent-col">
+            <p class="parent-names" data-i18n-html="brideParents">Mr P.K.C.J Dharmapriya<br />and<br />Mrs Padma Kumarihami</p>
+            <p class="parent-role" data-i18n="brideRole">Loving daughter</p>
+            <h2 class="script-name" data-i18n="bride">Bhashi</h2>
+          </div>
+          <p class="and-word">&amp;</p>
+          <div class="parent-col">
+            <p class="parent-names" data-i18n-html="groomParents">Mr C.T Kamal Premavansha<br />and<br />Mrs L.D.S Malani Shanthilatha</p>
+            <p class="parent-role" data-i18n="groomRole">Loving son</p>
+            <h2 class="script-name" data-i18n="groom">Sandaru</h2>
+          </div>
+        </div>
+        <p class="invite-text" data-i18n-html="inviteText">warmly request the honour of your presence<br />at their evening reception on</p>
+        <p class="wedding-date" data-i18n="weddingDate">Tuesday, 19 January 2027</p>
+        <p class="wedding-time" data-i18n="weddingTime">4.00 PM – 10.00 PM</p>
+        <p class="wedding-venue" data-i18n-html="weddingVenue">The Rusty Villa<br />Kotagala, Hatton</p>
       </div>
     </section>
 
@@ -158,51 +159,15 @@
         <span class="ornament-line"></span><span class="ornament-flower">✿</span><span class="ornament-line"></span>
       </div>
       <div class="venue-card">
+        <img class="venue-photo" src="images/venue.jpg" alt="The Rusty Villa, Kotagala" loading="lazy" decoding="async" />
         <p class="venue-kicker" data-i18n="venueKicker">Venue</p>
-        <h3 class="venue-name" data-i18n="venueName">Rozella Banquets</h3>
-        <p class="venue-address" data-i18n="venueAddress">Rozella Station Road</p>
-        <a class="btn-outline" href="https://maps.app.goo.gl/buLbDUNYYAHEANUNA" target="_blank" rel="noopener" data-i18n="openMaps">Open in Maps</a>
+        <h3 class="venue-name" data-i18n="venueName">The Rusty Villa</h3>
+        <p class="venue-address" data-i18n="venueAddress">Kotagala, Hatton</p>
+        <a class="btn-outline" href="https://maps.app.goo.gl/epuNa1mZt7oiHGiX6" target="_blank" rel="noopener" data-i18n="openMaps">Open in Maps</a>
         <button class="btn-outline" id="addCalendar" type="button" data-i18n="addCalendar">Add to Calendar</button>
       </div>
     </section>
 
-    <!-- PHOTO ALBUM -->
-    <section class="section album-section" id="gallery">
-      <p class="section-label" data-i18n="momentsLabel">Our moments</p>
-      <h2 class="section-title" data-i18n="momentsTitle">Little memories</h2>
-      <div class="ornament" aria-hidden="true">
-        <span class="ornament-line"></span><span class="ornament-flower">✿</span><span class="ornament-line"></span>
-      </div>
-      <div class="album-slider" data-album>
-        <div class="album-viewport" data-album-viewport>
-          <div class="album-track" data-album-track>
-            <figure class="album-slide">
-              <button class="album-open" type="button" data-album-open aria-label="Maximize photo 1">
-                <img src="images/album-1.jpeg" alt="Sandaru and Bhashi" loading="lazy" decoding="async" />
-              </button>
-            </figure>
-            <figure class="album-slide">
-              <button class="album-open" type="button" data-album-open aria-label="Maximize photo 2">
-                <img src="images/album-2.jpeg" alt="Sandaru and Bhashi" loading="lazy" decoding="async" />
-              </button>
-            </figure>
-            <figure class="album-slide">
-              <button class="album-open" type="button" data-album-open aria-label="Maximize photo 3">
-                <img src="images/album-3.jpeg" alt="Sandaru and Bhashi" loading="lazy" decoding="async" />
-              </button>
-            </figure>
-            <figure class="album-slide">
-              <button class="album-open" type="button" data-album-open aria-label="Maximize photo 4">
-                <img src="images/album-4.jpeg" alt="Sandaru and Bhashi" loading="lazy" decoding="async" />
-              </button>
-            </figure>
-          </div>
-          <button class="album-nav album-prev" type="button" data-album-prev aria-label="Previous photo">&#8249;</button>
-          <button class="album-nav album-next" type="button" data-album-next aria-label="Next photo">&#8250;</button>
-        </div>
-        <div class="album-dots" data-album-dots></div>
-      </div>
-    </section>
 
     <!-- RSVP -->
     <section class="section rsvp-section" id="rsvp">
@@ -240,13 +205,13 @@
       <div class="contact-card">
         <p class="contact-title" data-i18n="rsvpContact">RSVP &amp; Contact</p>
         <div class="contact-grid">
-          <a class="contact" href="tel:+94787483062">
-            <span class="contact-name" data-i18n="personBoth">Sandaru &amp; Bhashi</span>
-            <span class="contact-num">078 748 3062</span>
+          <a class="contact" href="tel:+94705949450">
+            <span class="contact-name" data-i18n="personBoth">Bhashi &amp; Sandaru</span>
+            <span class="contact-num">070 594 9450</span>
           </a>
         </div>
         <div class="contact-wa">
-          <a class="btn-outline small" href="https://wa.me/94787483062?text=Hello%20Sandaru%20and%20Bhashi%2C%20I%20have%20received%20your%20wedding%20invitation." target="_blank" rel="noopener" data-i18n="waBoth">WhatsApp us</a>
+          <a class="btn-outline small" href="https://wa.me/94705949450?text=Hello%20Bhashi%20and%20Sandaru%2C%20I%20have%20received%20your%20evening%20reception%20invitation." target="_blank" rel="noopener" data-i18n="waBoth">WhatsApp us</a>
         </div>
       </div>
     </section>
@@ -257,8 +222,8 @@
         <span class="ornament-line"></span><span class="ornament-flower">✿</span><span class="ornament-line"></span>
       </div>
       <p class="footer-save" data-i18n="saveDate">Save the date</p>
-      <p class="footer-date">17 · 01 · 2027</p>
-      <p class="footer-script"><span data-i18n="groom">Sandaru</span> &amp; <span data-i18n="bride">Bhashi</span></p>
+      <p class="footer-date">19 · 01 · 2027</p>
+      <p class="footer-script"><span data-i18n="bride">Bhashi</span> &amp; <span data-i18n="groom">Sandaru</span></p>
       <p class="footer-line" data-i18n="sealed">Sealed with love.</p>
     </footer>
   </main>
@@ -340,10 +305,7 @@
     <img class="lightbox-img" data-lightbox-img alt="" />
     <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Next photo">&#8250;</button>
     <p class="lightbox-count" data-lightbox-count></p>
-  </div>
-
-  <audio id="bgMusic" loop preload="none">
-    <source src="assets/music.mp3?v=2" type="audio/mpeg" />
+  </div><source src="assets/music.mp3?v=2" type="audio/mpeg" />
   </audio>
 
   <script src="assets/config.js?v=12"></script>

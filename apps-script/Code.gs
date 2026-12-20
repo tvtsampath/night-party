@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  Sandaru & Bhashi — Wedding Guest API (Google Apps Script)
+ *  Bhashi & Sandaru — Evening Reception Guest API (Google Apps Script)
  * ============================================================
  *
  *  What this does
@@ -19,7 +19,7 @@
  *  2. Delete the default code, paste this whole file, then save.
  *  3. Change the DEFAULT_* credentials below (groom + bride).
  *  4. Select the `setup` function and click Run. Authorise it.
- *     A Google Sheet named "Sandaru & Bhashi Homecoming Guest List" is created with
+ *     A Google Sheet named "Bhashi & Sandaru Evening Reception Guest List" is created with
  *     Guests, BrideGuests and Settings tabs; its ID is stored in
  *     Script Properties.
  *  5. Deploy > New deployment > type "Web app".
@@ -42,7 +42,7 @@
 
 /* ----------------------- Configuration ----------------------- */
 
-var SPREADSHEET_NAME = 'Sandaru & Bhashi Homecoming Guest List';
+var SPREADSHEET_NAME = 'Bhashi & Sandaru Evening Reception Guest List';
 var GUESTS_SHEET = 'Guests';
 var BRIDE_GUESTS_SHEET = 'BrideGuests';
 var SETTINGS_SHEET = 'Settings';
@@ -51,11 +51,11 @@ var SESSION_TTL_SECONDS = 8 * 60 * 60; // 8 hours
 
 // Groom-side admin account. Used by setup() the very first time only.
 var DEFAULT_ADMIN_USERNAME = 'admin';
-var DEFAULT_ADMIN_PASSWORD = 'admin@#65610';
+var DEFAULT_ADMIN_PASSWORD = 'CHANGE-ME-groom-password';
 
 // Bride-side admin account. Used by setup() the very first time only.
 var DEFAULT_BRIDE_ADMIN_USERNAME = 'bhashi';
-var DEFAULT_BRIDE_ADMIN_PASSWORD = 'admin@#65610';
+var DEFAULT_BRIDE_ADMIN_PASSWORD = 'CHANGE-ME-bride-password';
 
 // Used by resetAdminCredentials() when you run it from the editor.
 var NEW_ADMIN_USERNAME = 'admin';

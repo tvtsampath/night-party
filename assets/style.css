@@ -1,5 +1,5 @@
 /* =========================================================
-   Sandaru & Bhashi — Wedding Invitation
+   Bhashi & Sandaru — Wedding Invitation
    Floral elegant theme
    ========================================================= */
 
@@ -410,8 +410,9 @@ html[lang="si"] .footer-date { letter-spacing: 0.05em; }
 
 .env-letter-brand {
   font-family: var(--font-script);
-  font-size: clamp(1.8rem, 6.5vw, 2.6rem);
+  font-size: clamp(1.5rem, 5.6vw, 2.2rem);
   line-height: 1;
+  white-space: nowrap;
   color: var(--gold-deep);
 }
 .env-letter-blossom {
@@ -1237,3 +1238,53 @@ body.lightbox-open { overflow: hidden; }
   .heart-rain { display: none; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* =========================================================
+   DARK RED · GOLD · BLACK THEME (evening reception)
+   ========================================================= */
+:root {
+  --ivory: #0f0507; --cream: #1a0a0e; --paper: #1b0a0f;
+  --ink: #f0e3ca; --muted: #c2a984;
+  --gold: #d4a95a; --gold-soft: #b88c43; --gold-deep: #ecd08e;
+  --red: #9b1c31; --red-deep: #6e1121;
+  --line: rgba(212, 169, 90, 0.38);
+}
+body {
+  background-color: #0b0305;
+  background-image:
+    radial-gradient(900px 520px at 10% -8%, rgba(155, 28, 49, 0.38), transparent 62%),
+    radial-gradient(800px 520px at 94% 6%, rgba(212, 169, 90, 0.13), transparent 62%),
+    radial-gradient(760px 620px at 50% 108%, rgba(155, 28, 49, 0.30), transparent 60%);
+}
+.intro {
+  background-image:
+    radial-gradient(700px 520px at 18% 8%, rgba(155, 28, 49, 0.45), transparent 62%),
+    radial-gradient(700px 520px at 84% 90%, rgba(212, 169, 90, 0.16), transparent 62%);
+}
+.intro-video, .intro-video video { background: #0b0305; }
+.seal {
+  color: #f6dfa6; border-color: var(--gold);
+  background: radial-gradient(circle at 35% 30%, #b02a3f, #6e1121 72%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), inset 0 0 0 3px rgba(212, 169, 90, 0.35);
+}
+.btn-solid, .btn-seal { background: var(--red); color: #fbe9bd; border-color: var(--gold); }
+.btn-solid:hover, .btn-seal:hover { background: var(--red-deep); border-color: var(--gold-deep); box-shadow: 0 12px 26px rgba(0, 0, 0, 0.5); }
+.btn-outline { color: var(--gold-deep); border-color: var(--gold); }
+.btn-outline:hover { background: var(--gold); border-color: var(--gold); color: #1a0a0e; }
+.intro-names, .names, .script-name, .env-letter-brand { color: #f2d28f; }
+.parents { display: grid; grid-template-columns: 1fr; gap: 6px; align-items: center; margin: 12px 0 8px; }
+.parent-col { text-align: center; }
+.parent-names { font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.55; margin: 0 0 8px; color: var(--ink); }
+.parent-role { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin: 0 0 2px; }
+.parents .script-name, .parents .and-word { margin: 0; }
+.venue-photo { display: block; width: 100%; border-radius: 6px; margin: 0 0 18px; border: 1px solid var(--line); }
+.lang-switch { background: rgba(20, 7, 10, 0.88); border-color: var(--line); }
+.lang-switch button { color: var(--gold-deep); }
+.lang-switch button.is-active { color: #1a0a0e; }
+.scroll-cue { background: radial-gradient(circle at 35% 30%, rgba(60, 16, 24, 0.95), rgba(20, 7, 10, 0.85)); border-color: var(--gold); }
+.nav { background: rgba(15, 5, 7, 0.9); border-color: var(--line); }
+.nav a { color: var(--gold-deep); }
+.venue-card { background: linear-gradient(160deg, rgba(40, 12, 19, 0.95), rgba(18, 6, 9, 0.9)); }
+.contact:hover { background: rgba(212, 169, 90, 0.08); }
+.footer { background: linear-gradient(180deg, transparent, rgba(110, 17, 33, 0.35)); }
+.guest-name { color: #f6dfa6; background-image: linear-gradient(180deg, rgba(212, 169, 90, 0.30), rgba(212, 169, 90, 0.08)); text-shadow: none; }

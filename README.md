@@ -1,4 +1,13 @@
-# Sandaru & Bhashi — Digital Wedding Invitation
+# Bhashi & Sandaru — Evening Reception Invitation
+
+Tuesday, 19 January 2027 · 4.00 PM – 10.00 PM · The Rusty Villa, Kotagala, Hatton.
+This is a separate project from the homecoming invitation: deploy its own Apps Script
+(`apps-script/Code.gs`), paste the new `/exec` URL into `assets/config.js`, and publish it
+from its own GitHub repo. Everything below was written for the original template.
+
+---
+
+# Bhashi & Sandaru — Digital Wedding Invitation
 
 A floral‑elegant, single‑page digital wedding card with:
 
@@ -96,7 +105,7 @@ The admin login, guest list and guest lookup all run through a free
 ### Step 2 — Run the setup function
 1. In the function dropdown (top toolbar), choose **setup**.
 2. Click **Run**. Approve the Google permissions when prompted.
-3. A new Google Sheet called **D&M Wedding Guest List** is created with three
+3. A new Google Sheet called **Bhashi & Sandaru Evening Reception Guest List** is created with three
    tabs: `Guests` (groom's list), `BrideGuests` (bride's list) and `Settings`.
    Its ID is saved automatically.
    (Check **View → Logs** to see the Sheet URL and both admin usernames.)
@@ -239,11 +248,11 @@ You can also test without a code using `?to=Mr.%20%26%20Mrs.%20Silva`.
 ## 5. WhatsApp RSVP
 
 - The reply button opens WhatsApp with the guest’s name and attendance choice
-  pre‑filled, addressed to **078 748 3062** (the number shared by Sandaru & Bhashi).
+  pre‑filled, addressed to **070 594 9450** (the number shared by Bhashi & Sandaru).
 - To change the number, edit this line in `assets/app.js`:
 
   ```js
-  var RSVP_WHATSAPP = "94787483062";
+  var RSVP_WHATSAPP = "94705949450";
   ```
 
   Use the international format without `+`.

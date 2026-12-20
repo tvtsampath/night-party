@@ -1,5 +1,5 @@
 /* =========================================================
-   Sandaru & Bhashi — Wedding Invitation
+   Bhashi & Sandaru — Wedding Invitation
    Interactions: intro, language switch (EN / Sinhala),
    guest personalisation, calendar file,
    WhatsApp RSVP, scroll reveals, heart rain.
@@ -7,7 +7,7 @@
 
 (function () {
   "use strict";
-  var RSVP_WHATSAPP = "94787483062"; // Sandaru & Bhashi — RSVP number
+  var RSVP_WHATSAPP = "94705949450"; // Bhashi & Sandaru — RSVP number
   var API_URL = String((window.DM_CONFIG && window.DM_CONFIG.API_URL) || "").trim();
 
   /* ---------- Translations ---------- */
@@ -18,9 +18,9 @@
       introTogether: "Together with our families",
       openInvite: "Open Invitation",
       tapSeal: "Tap to break the seal",
-      heroEyebrow: "The Homecoming of",
-      heroDate: "Sunday · 17 January 2027",
-      heroPlace: "Rozella Banquets · Rozella Station Road",
+      heroEyebrow: "The Evening Reception of",
+      heroDate: "Tuesday · 19 January 2027",
+      heroPlace: "The Rusty Villa · Kotagala, Hatton",
       guestLine: "You are warmly invited to share in our joy.",
       navAria: "Invitation sections",
       navHome: "Home",
@@ -28,17 +28,21 @@
       navVenue: "Venue",
       navRsvp: "RSVP",
       togetherParents: "Together with their parents",
-      inviteText: "warmly request the honour of your presence<br />to celebrate their homecoming on",
-      weddingDate: "Sunday, 17 January 2027",
-      weddingTime: "10.00 AM – 3.00 PM",
-      weddingVenue: "Rozella Banquets<br />Rozella Station Road",
+      brideParents: "Mr P.K.C.J Dharmapriya<br />and<br />Mrs Padma Kumarihami",
+      groomParents: "Mr C.T Kamal Premavansha<br />and<br />Mrs L.D.S Malani Shanthilatha",
+      brideRole: "Loving daughter",
+      groomRole: "Loving son",
+      inviteText: "warmly request the honour of your presence<br />at their evening reception on",
+      weddingDate: "Tuesday, 19 January 2027",
+      weddingTime: "4.00 PM – 10.00 PM",
+      weddingVenue: "The Rusty Villa<br />Kotagala, Hatton",
       venueKicker: "The Venue",
-      venueName: "Rozella Banquets",
+      venueName: "The Rusty Villa",
       addCalendar: "Add to Calendar",
       openMaps: "Open in Maps",
       venueLabel: "Where we celebrate",
       venueTitle: "The Venue",
-      venueAddress: "Rozella Station Road",
+      venueAddress: "Kotagala, Hatton",
       momentsLabel: "Our moments",
       momentsTitle: "Little memories",
       rsvpLabel: "Kindly reply",
@@ -52,7 +56,7 @@
       sendRsvp: "Send reply via WhatsApp",
       formNote: "Your reply will open in WhatsApp so you can send it directly to us.",
       rsvpContact: "RSVP & Contact",
-      personBoth: "Sandaru & Bhashi",
+      personBoth: "Bhashi & Sandaru",
       waBoth: "WhatsApp us",
       saveDate: "Save the date",
       sealed: "Sealed with love.",
@@ -60,7 +64,7 @@
       langAria: "Language",
       musicMute: "Mute music",
       musicPlay: "Play music",
-      pageTitle: "Sandaru & Bhashi · Homecoming Invitation"
+      pageTitle: "Bhashi & Sandaru · Evening Reception Invitation"
     },
     si: {
       bride: "භාෂි",
@@ -68,9 +72,9 @@
       introTogether: "අපගේ පවුල් සමඟ",
       openInvite: "ආරාධනය විවෘත කරන්න",
       tapSeal: "මුද්‍රාව බිඳීමට තට්ටු කරන්න",
-      heroEyebrow: "ගෙදරට පැමිණීමේ මංගල්‍යය",
-      heroDate: "ඉරිදා · 2027 ජනවාරි 17",
-      heroPlace: "රොසෙල්ලා බැන්ක්වෙට්ස් · රොසෙල්ලා ස්ටේෂන් පාර",
+      heroEyebrow: "සන්ධ්‍යා පිළිගැනීම",
+      heroDate: "අඟහරුවාදා · 2027 ජනවාරි 19",
+      heroPlace: "රස්ටි විලා · කොටගල, හැටන්",
       guestLine: "අපගේ සතුටට ඔබත් සහභාගී වන ලෙස ආදරයෙන් ආරාධනා කරමු.",
       navAria: "ආරාධනා කොටස්",
       navHome: "මුල් පිටුව",
@@ -78,17 +82,21 @@
       navVenue: "ස්ථානය",
       navRsvp: "පිළිතුරු",
       togetherParents: "ඔවුන්ගේ දෙමාපියන් සමඟ",
-      inviteText: "ඔබගේ සහභාගීත්වය ඇතිව අපගේ ගෙදරට පැමිණීමේ මංගල්‍යය<br />සමරන ලෙස ඉතා ගෞරවයෙන් ඉල්ලා සිටිමු",
-      weddingDate: "ඉරිදා, 2027 ජනවාරි 17",
-      weddingTime: "පෙ.ව. 10.00 සිට ප.ව. 3.00 දක්වා",
-      weddingVenue: "රොසෙල්ලා බැන්ක්වෙට්ස්<br />රොසෙල්ලා ස්ටේෂන් පාර",
+      brideParents: "Mr P.K.C.J Dharmapriya<br />සහ<br />Mrs Padma Kumarihami",
+      groomParents: "Mr C.T Kamal Premavansha<br />සහ<br />Mrs L.D.S Malani Shanthilatha",
+      brideRole: "ආදරණීය දියණිය",
+      groomRole: "ආදරණීය පුත්‍රයා",
+      inviteText: "ඔබගේ සහභාගීත්වය ඇතිව අපගේ සන්ධ්‍යා පිළිගැනීම<br />සමරන ලෙස ඉතා ගෞරවයෙන් ඉල්ලා සිටිමු",
+      weddingDate: "අඟහරුවාදා, 2027 ජනවාරි 19",
+      weddingTime: "ප.ව. 4.00 සිට රාත්‍රී 10.00 දක්වා",
+      weddingVenue: "රස්ටි විලා<br />කොටගල, හැටන්",
       venueKicker: "ස්ථානය",
-      venueName: "රොසෙල්ලා බැන්ක්වෙට්ස්",
+      venueName: "රස්ටි විලා",
       addCalendar: "දින දර්ශනයට එක් කරන්න",
       openMaps: "සිතියමේ විවෘත කරන්න",
       venueLabel: "අපි සමරන ස්ථානය",
       venueTitle: "ස්ථානය",
-      venueAddress: "රොසෙල්ලා ස්ටේෂන් පාර",
+      venueAddress: "කොටගල, හැටන්",
       momentsLabel: "අපගේ මොහොතවල්",
       momentsTitle: "අපගේ මතක සටහන්",
       rsvpLabel: "කරුණාකර පිළිතුරු දෙන්න",
@@ -102,7 +110,7 @@
       sendRsvp: "WhatsApp හරහා පිළිතුරු යවන්න",
       formNote: "ඔබගේ පිළිතුර WhatsApp හි විවෘත වන අතර, එය අපට සෘජුවම යැවිය හැක.",
       rsvpContact: "පිළිතුරු සහ සම්බන්ධතා",
-      personBoth: "සඳරු සහ භාෂි",
+      personBoth: "භාෂි සහ සඳරු",
       waBoth: "WhatsApp කරන්න",
       saveDate: "දිනය මතක තබාගන්න",
       sealed: "ආදරයෙන් මුද්‍රා තබන ලදී.",
@@ -110,7 +118,7 @@
       langAria: "භාෂාව",
       musicMute: "සංගීතය නිහඬ කරන්න",
       musicPlay: "සංගීතය වාදනය කරන්න",
-      pageTitle: "සඳරු සහ භාෂි · ගෙදරට පැමිණීමේ ආරාධනය"
+      pageTitle: "භාෂි සහ සඳරු · සන්ධ්‍යා පිළිගැනීමේ ආරාධනය"
     }
   };
 
@@ -203,7 +211,7 @@
 
     var waLinks = document.querySelectorAll(".contact-wa a");
     if (waLinks.length >= 1) {
-      waLinks[0].href = "https://wa.me/94787483062?text=" + encodeURIComponent(waHello(t("personBoth")));
+      waLinks[0].href = "https://wa.me/94705949450?text=" + encodeURIComponent(waHello(t("personBoth")));
     }
 
     document.title = t("pageTitle");
@@ -413,7 +421,7 @@
     return [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Sandaru and Bhashi//Wedding//EN",
+      "PRODID:-//Bhashi and Sandaru//Evening Reception//EN",
       "CALSCALE:GREGORIAN",
       "BEGIN:VTIMEZONE",
       "TZID:Asia/Colombo",
@@ -425,13 +433,13 @@
       "END:STANDARD",
       "END:VTIMEZONE",
       "BEGIN:VEVENT",
-      "UID:sandaru-bhashi-homecoming-20270117@invitation",
+      "UID:bhashi-sandaru-evening-20270119@invitation",
       "DTSTAMP:" + stamp,
-      "DTSTART;TZID=Asia/Colombo:20270117T100000",
-      "DTEND;TZID=Asia/Colombo:20270117T150000",
-      "SUMMARY:Homecoming of Sandaru & Bhashi",
-      "LOCATION:Rozella Banquets\\, Rozella Station Road",
-      "DESCRIPTION:Together with their parents\\, Sandaru and Bhashi warmly request the honour of your presence. Reception at 10.00 AM. RSVP: 078 748 3062.",
+      "DTSTART;TZID=Asia/Colombo:20270119T160000",
+      "DTEND;TZID=Asia/Colombo:20270119T220000",
+      "SUMMARY:Evening Reception of Bhashi & Sandaru",
+      "LOCATION:The Rusty Villa\\, Kotagala\\, Hatton",
+      "DESCRIPTION:Together with their parents\\, Bhashi and Sandaru warmly request the honour of your presence. Evening reception 4.00 PM – 10.00 PM. RSVP: 070 594 9450.",
       "END:VEVENT",
       "END:VCALENDAR"
     ].join("\r\n");
@@ -443,7 +451,7 @@
       var url = URL.createObjectURL(blob);
       var a = document.createElement("a");
       a.href = url;
-      a.download = "sandaru-bhashi-homecoming.ics";
+      a.download = "bhashi-sandaru-evening.ics";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -465,14 +473,14 @@
       if (currentLang === "si") {
         message =
           "ආයුබෝවන්, මම " + name + ". " +
-          "සඳරු සහ භාෂි ගේ ගෙදරට පැමිණීමේ මංගල්‍යයට මගේ ආරාධනය " +
+          "භාෂි සහ සඳරු ගේ සන්ධ්‍යා පිළිගැනීමට මගේ ආරාධනය " +
           (attend === "joyfully accept" ? "සතුටින් පිළිගනිමි" : "කණගාටුවෙන් ප්‍රතික්ෂේප කරමි") +
-          ". 2027 ජනවාරි 17 ඉරිදා, රොසෙල්ලා බැන්ක්වෙට්ස්, රොසෙල්ලා ස්ටේෂන් පාර.";
+          ". 2027 ජනවාරි 19 අඟහරුවාදා, රස්ටි විලා, කොටගල, හැටන්.";
       } else {
         message =
           "Hello, this is " + name + ". " +
-          "I " + attend + " the invitation to the homecoming of Sandaru & Bhashi " +
-          "on Sunday, 17 January 2027 at Rozella Banquets, Rozella Station Road.";
+          "I " + attend + " the invitation to the evening reception of Bhashi & Sandaru " +
+          "on Tuesday, 19 January 2027 at The Rusty Villa, Kotagala, Hatton.";
       }
 
       var url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
