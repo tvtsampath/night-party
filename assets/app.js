@@ -28,7 +28,7 @@
       navVenue: "Venue",
       navRsvp: "RSVP",
       togetherParents: "Together with their parents",
-      brideParents: "Mr P.K.C.J Dharmapriya<br />and<br />Mrs Padma Kumarihami",
+      brideParents: "Dr P.K.C.J Dharmapriya<br />and<br />Mrs Padma Kumarihami",
       groomParents: "Mr C.T Kamal Premavansha<br />and<br />Mrs L.D.S Malani Shanthilatha",
       brideRole: "Loving daughter",
       groomRole: "Loving son",
