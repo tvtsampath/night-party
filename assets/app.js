@@ -84,7 +84,7 @@
       navVenue: "ස්ථානය",
       navRsvp: "පිළිතුරු",
       togetherParents: "ඔවුන්ගේ දෙමාපියන් සමඟ",
-      brideParents: "Mr P.K.C.J Dharmapriya<br />සහ<br />Mrs Padma Kumarihami",
+      brideParents: "Dr P.K.C.J Dharmapriya<br />සහ<br />Mrs Padma Kumarihami",
       groomParents: "Mr C.T Kamal Premavansha<br />සහ<br />Mrs L.D.S Malani Shanthilatha",
       brideRole: "ආදරණීය දියණිය",
       groomRole: "ආදරණීය පුත්‍රයා",
