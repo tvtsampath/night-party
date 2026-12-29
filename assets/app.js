@@ -7,7 +7,7 @@
 
 (function () {
   "use strict";
-  var RSVP_WHATSAPP = "94705949450"; // Bhashi & Sandaru — RSVP number
+  var RSVP_WHATSAPP = "94702244102"; // Bhashi & Sandaru — RSVP number
   var API_URL = String((window.DM_CONFIG && window.DM_CONFIG.API_URL) || "").trim();
 
   /* ---------- Translations ---------- */
