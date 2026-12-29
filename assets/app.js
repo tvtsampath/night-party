@@ -32,7 +32,7 @@
       groomParents: "Mr C.T Kamal Premavansha<br />and<br />Mrs L.D.S Malani Shanthilatha",
       brideRole: "Loving daughter",
       groomRole: "Loving son",
-      inviteText: "warmly request the honour of your presence<br />at their evening reception on",
+      inviteText: "warmly request the honour of your presence<br />at their evening reception <br />held in celebration of their marriage on",
       weddingDate: "Tuesday, 19 January 2027",
       weddingTime: "4.00 PM – 10.00 PM",
       weddingVenue: "The Rusty Villa<br />Kotagala, Hatton",
